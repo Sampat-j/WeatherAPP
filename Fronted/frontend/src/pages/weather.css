@@ -1,0 +1,77 @@
+.weather-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left section */
+.weather-left {
+  width: 50%;
+  padding: 40px;
+  background: #ffffff;
+}
+
+.weather-left h2 {
+  margin-bottom: 20px;
+}
+
+.weather-left input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.weather-left button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weather-left button:hover {
+  background: #0056b3;
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f1f7ff;
+  border-radius: 6px;
+}
+
+.logout {
+  margin-top: 20px;
+  background: #dc3545 !important;
+}
+
+.logout:hover {
+  background: #a71d2a !important;
+}
+
+/* Right section (Map) */
+.weather-right {
+  width: 50%;
+  height: 100vh;        
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .weather-layout {
+    flex-direction: column;
+  }
+
+  .weather-left,
+  .weather-right {
+    width: 100%;
+    height: 50vh;
+  }
+}
