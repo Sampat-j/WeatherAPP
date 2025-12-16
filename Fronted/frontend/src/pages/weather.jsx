@@ -3,7 +3,7 @@ import API from "../services/api";
 import { useNavigate } from "react-router-dom";
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import "../leafletIcon";
-import "./Weather.css";
+import "./weather.css";
 
 function Weather() {
   const [city, setCity] = useState("");
